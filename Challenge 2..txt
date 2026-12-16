@@ -1,0 +1,28 @@
+Challenge 2.
+
+| Model A (slechte data) | Model B (goede data) |	
+| Aantal goed (van 10) | A: 7x | B: 10x|
+| Score in procenten | 70% | 100% |
+| Wat ging vooral fout? | Heel vaak twijfelt hij van welke het daadwerkelijk is. | Hij doet het goed, zelfs in andere locaties.|
+
+
+
+Waarom faalt Model A als je de achtergronden omdraait.
+
+
+Heel vaak twijfelt hij van welke het daadwerkelijk is. Bij andere achtergronden doet hij het niet echt goed omdat ik denk dat hij normaal getrained is op een witte achtergrond en beide modellen op andere plekken en doordat hij op zo weinig getrained is op verschillende plekken, weet hij weinig en doet hij het niet goed als je van locatie verandert. Ook als je bijvoorbeeld een interessante achtergrond hebt en dan hem omdraait, dan is hij heel anders en weet je model niet helemaal meer wat hij moet doen.
+
+
+
+
+
+
+Eén voorbeeld uit de echte wereld waar eenzijdige data gevaarlijk kan zijn.
+
+Ik denk dat een gevaarlijk voorbeeld van eenzijdige data in het medische, ziekenhuis gedeelte kan zijn. Want als de data misschien op maar 1 patient test, kan hij misschien wel verkeerde diagnoses geven.
+
+
+
+Wat betekent dit voor jouw eigen dataset?
+
+Het betekent dat ik veel verschillende scenarios moet testen met de ai die ik ga maken, dus in verschillende locaties, belichting en personen.
